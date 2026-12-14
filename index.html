@@ -1,33 +1,18 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5ee">
-  <meta name="naboskab-api" content="">
-  <title>Naboskab · Neighbourhood tool sharing</title>
-  <link rel="stylesheet" href="style.css?v=community-library-2">
-  <script src="config.js?v=community-library-2" defer></script>
-  <script src="supabase-data.js?v=community-library-2" defer></script>
-  <script src="demo-loans.js?v=community-library-2" defer></script>
-  <script src="data.js?v=community-library-2" defer></script>
-  <script src="demo-ui.js?v=community-library-2" defer></script>
-  <script src="app.js?v=community-library-2" defer></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#234c40"><title>Neighbour help · Naboskab</title>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="dark-horse/style.css">
+  <script defer src="dark-horse/local.js"></script><script defer src="dark-horse/model.js"></script><script defer src="dark-horse/app.js"></script>
 </head>
-<body>
-  <header class="masthead">
-    <div class="shell header-inner">
-      <a class="brand" href="#home">Nabo<span>skab</span><small>ODENSE · DENMARK</small></a>
-      <nav aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#browse">Browse</a><a href="#calendar" data-demo-nav hidden>Calendar</a>
-        <a href="#loans" data-demo-nav hidden>My loans</a><a href="#messages">Messages</a>
-        <a href="#residents" data-demo-nav hidden>Residents</a><a href="#profile">Profile</a>
-      </nav>
-      <a class="avatar" href="#profile" aria-label="Clara Jensen’s profile">CJ</a>
-    </div>
-  </header>
-  <main class="shell" id="app"></main>
-  <dialog id="tool-dialog" aria-labelledby="tool-title"></dialog>
+<body class="dh">
+  <header class="masthead"><div class="shell header-inner">
+    <a class="brand" href="#board">Nabo<span>skab</span><small>NEIGHBOUR HELP</small></a>
+    <nav aria-label="Main navigation"><a href="#board">Requests</a><a href="#activity">My activity</a><a href="#residents">Residents</a></nav>
+    <label class="switcher">Demo resident<select id="switch-resident"></select></label>
+  </div></header>
+  <main class="shell" id="app" tabindex="-1"></main>
+  <footer class="shell foot"><span>Naboskab · Odense</span></footer>
   <div id="notice" role="status" aria-live="polite"></div>
-</body>
-</html>
+</body></html>
